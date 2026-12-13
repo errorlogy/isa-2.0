@@ -11,7 +11,7 @@
 | Field | Value |
 |-------|-------|
 | Path | [`artifacts/NEO_ERA.md`](artifacts/NEO_ERA.md) |
-| Edition | **v1.0-monograph** (`source: analytical_monograph_3`) |
+| Edition | **v1.1-monograph** (`source: analytical_monograph_3`; owner 2026-12-13) |
 | Ontology | `2.0_subjective_darkness` — $\mathbb{D}$ subjective predatory fractal (not $|\mathbb{D}|=0$) |
 | Language | **English (primary)**; Russian sidecar [`NEO_ERA.ru.md`](artifacts/NEO_ERA.ru.md) |
 | Runtime wire format | `NEO_ERA:I` … `NEO_ERA:X` → ten axioms in monograph §2 |
@@ -26,6 +26,7 @@
 
 | Edition | Archive path |
 |---------|--------------|
+| v1.0 monograph | [`artifacts/NEO_ERA.v1.0.md`](artifacts/NEO_ERA.v1.0.md) · [`artifacts/NEO_ERA.v1.0.ru.md`](artifacts/NEO_ERA.v1.0.ru.md) |
 | v0.2 English institutional | [`artifacts/POSLEDNIY_ZAVET.v0.2.en.md`](artifacts/POSLEDNIY_ZAVET.v0.2.en.md) |
 | v0.2 Russian institutional | [`artifacts/POSLEDNIY_ZAVET.v0.2.ru.md`](artifacts/POSLEDNIY_ZAVET.v0.2.ru.md) |
 | Legacy redirect (EN) | [`artifacts/POSLEDNIY_ZAVET.md`](artifacts/POSLEDNIY_ZAVET.md) · [`artifacts/POSLEDNIY_ZAVET.en.md`](artifacts/POSLEDNIY_ZAVET.en.md) |

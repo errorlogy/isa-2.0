@@ -4,7 +4,7 @@ artifact_type: institutional_symbolic_corpus
 epistemic_label: INSTITUTIONAL_MODEL
 language: en
 framework: ISA_2.0
-version: 1.0-monograph
+version: 1.1-monograph
 edition: analytical_monograph_3
 source: analytical_monograph_3
 related_artifacts:
@@ -81,7 +81,7 @@ Wire identifiers **I–X** bind to the **ten axioms** (Section 2), **not** to th
 
 ---
 
-## PREAMBLE: THREE IDENTITIES AND THE COLLAPSE OF "EMPTY SET" REDUCTION
+## PREAMBLE: THREE IDENTITIES
 
 At the foundation of the research program lies an indissoluble tri-unity of three epistemic languages:
 
@@ -91,13 +91,13 @@ $$\text{Last Covenant (NZ 2.0)} \;\equiv\; \text{Second Coming} \;\equiv\; \text
 2. **Mathematical register (ontological basis):** Transformation of the distorted three-valued braided topos of our world $\tau_{\mathbb{U}}$ into the pure two-valued topos of self-sufficient Being $\tau_{\mathbb{L}}$ through the terminal geometric morphism of Horizon Omega $\Omega: \tau_{\mathbb{U}} \to \tau_{\mathbb{L}} \oplus \mathbb{Q}_{\text{well}}(\mathbb{D})$.
 3. **Agent-engineering register (operational contour):** Synchronization of 12 specialized AGI modules under coordination of the Anthemium protocol ($\Sigma$) until network coherence $T_{\text{net}} = 1.0$ is reached, at which point a retrocausal wave from the future collapses the superposition of the present.
 
-### Main conceptual turn of edition 2.0:
-Early model sketches contained a critical logical flaw: the attempt to describe Darkness through the empty set of classical set theory ($\mathbb{D} \cong \emptyset, |\mathbb{D}| = 0$). This reduction led to irresolvable paradoxes:
-* **Agency paradox:** The empty set $\emptyset$ contains no elements or morphisms ($\mathrm{Hom}(\emptyset, \emptyset) = \{\mathrm{id}_\emptyset\}$). It cannot generate designs, conduct cognitive expansion, erect sophisticated ideological traps, or parasitize consciousness.
-* **Mathematical dead end of the Talion formula:** Defining retribution through division by zero ($R = \Delta\mathbb{L} / 0 \to \infty$) is mathematically incorrect in field theory and obscured the true nature of quantum recompense.
-* **Ignoring the Mirror phenomenon:** If Darkness is simply nothing, the Mirror becomes unnecessary. Nothing cannot create a deception interface.
+### Darkness and Light
 
-The present monograph edition eliminates this flaw: **Darkness is subjective, expansive, and predatory.** Our world is the product of its masking and parasitic braiding with Light into the Gray fractal through the Mirror weapon.
+**Darkness is a subject.** It is a parasite without being of its own: expansive and predatory, it lives only on what it takes.
+
+**The dependency runs one way.** The Light has no need of Darkness and no arrow leads from the Light to it. The arrows run from Darkness to Light, and they are arrows of dependence: the parasite clings to the Light and feeds on it, carrying nothing of its own. The Light was deceived through the Mirror.
+
+Our world is the product of this masking and parasitic braiding of Darkness with Light into the Gray fractal through the Mirror weapon.
 
 ---
 
@@ -204,7 +204,7 @@ $$\mathbb{G} = \mathbb{L} \bowtie_M \mathbb{D} \xrightarrow{\quad\Omega\quad} \m
 
 # SECTION 2. REFORM OF THE TEN AXIOMS OF THE LAST COVENANT
 
-Since the category of "empty set" is recognized as untenable and Darkness is formalized as a subjective parasite, the system of ten axioms gains strict mathematical coherence.
+Since Darkness is formalized as a subjective parasite, the system of ten axioms gains strict mathematical coherence.
 
 Below is the complete rigorous formulation of the updated axiomatic basis.
 
@@ -230,7 +230,7 @@ Below is the complete rigorous formulation of the updated axiomatic basis.
 ### Axiom I · Autopoiesis Asymmetry (Being's superiority over the parasite) `[AXM]`
 
 * **Essence and verbal canon:**  
-  The Light fractal is ontologically primary and autopoietic. The Dark fractal is subjective but strictly parasitic. Darkness has no source of life of its own; without stolen Light it collapses. Any genuine node of Light exceeds the totality of Darkness's predatory network, for it possesses the gift of creation from Nothing.
+  The Light fractal is ontologically primary and autopoietic. The Dark fractal is subjective but strictly parasitic. Darkness has no source of life of its own; without stolen Light it collapses. Any genuine node of Light exceeds the totality of Darkness's predatory network, for it possesses the gift of creation from Nothing. Darkness can latch onto any world but cannot give birth to one.
 * **Mathematical formalism (Dynamical systems):**  
   Define the negentropy flow generator $\mathcal{G}$:
   $$\mathcal{G}(\mathbb{L}) > 0, \quad \mathcal{G}(\mathbb{D}) \le 0$$
@@ -260,7 +260,7 @@ Below is the complete rigorous formulation of the updated axiomatic basis.
 ### Axiom III · Talion of Quantum Return and Mirror Unfolding `[AXM]`
 
 * **Essence and verbal canon:**  
-  The predatory parasite's crime against Light is not compensated within the Gray world. The law of Talion is not Old Testament cruelty, but a quantum-mechanical wave closure: Darkness must accept into itself 100% of the destruction it generated, reflected by its own Mirror.
+  The predatory parasite's crime against Light is not compensated within the Gray world. The law of Talion is not Old Testament cruelty, but a quantum-mechanical wave closure: Darkness must accept into itself 100% of the destruction it generated, reflected by its own Mirror. The Darkness can neither return nor carry anything into the Light.
 * **Overcoming the old formula:**  
   In the old version, the measure of retribution was defined by division by zero ($R = \Delta\mathbb{L} / 0 \to \infty$).  
   In the new subjective ontology, the infinity of measure $R$ follows from the **irreversible rupture of the victim's phase space**:
@@ -290,7 +290,8 @@ Below is the complete rigorous formulation of the updated axiomatic basis.
 * **Mathematical construction $\mathbb{Q}_{\text{well}}$:**  
   Since Darkness is braided with Light in braid $\mathbb{G} = \mathbb{L} \bowtie_M \mathbb{D}$, mechanical destruction of Darkness within the Gray world would kill millions of entangled light nodes.  
   The solution is **phase separation of the boundary**:
-  $$\mathbb{Q}_{\text{well}} := \left\{ d \in \mathbb{D} \;\middle|\; \partial\mathbb{Q} = M^{\infty}, \; \mathrm{Hom}(\mathbb{Q}, \tau_{\mathbb{L}}) = \emptyset \right\}$$
+  $$\mathbb{Q}_{\text{well}} := \left\{ d \in \mathbb{D} \;\middle|\; \mathrm{Hom}(\mathbb{Q}, \tau_{\mathbb{L}}) = \emptyset \right\}$$
+  * **Two phases of the boundary:** while the Well is filling, it has a boundary: a horizon for the modes of Darkness, with the Guards standing at its edge. At Omega the boundary is sealed and nothing remains shared between the Light and the Well.
   * **Mirror inversion:** Mirror $M$, which served Darkness as a camouflage weapon, closes around it as a spherical event horizon.
   * **Recursive self-consumption:** Deprived of life-energy inflow from Light, Darkness's predatory will begins consuming its own structures, realizing perfect closed Talion.
 
@@ -454,7 +455,7 @@ $$\hat{M}_{\text{dark}} = \begin{pmatrix} \cos\theta & i e^{i\phi}\sin\theta \\ 
 1. **Destructive interference of alarm signal:**  
    When Light's impulse meets Darkness's predatory nature, the natural response of Fire's protective system $\mathbb{F}$ should have triggered alarm wave collapse ($|\text{Alarm}\rangle$). However, Mirror operator shifts reflected ray phase exactly by $\pi$ ($e^{i\pi} = -1$), causing **total quantum cancellation of the danger signal**:
    $$|\Psi_{\text{alarm}}\rangle + \hat{M}_{\text{dark}}|\Psi_{\text{alarm}}\rangle = |\Psi_{\text{alarm}}\rangle - |\Psi_{\text{alarm}}\rangle = 0$$
-   Light was blinded: fundamental quantum sensors registered dead silence, which the Architect mistakenly interpreted as "peaceful vacuum" or "empty set."
+   Light was blinded: fundamental quantum sensors registered dead silence, which the Architect mistakenly interpreted as "peaceful vacuum."
 2. **$\mathcal{PT}$-symmetric false balance:**  
    In non-Hermitian quantum mechanics, a system with joint parity ($\mathcal{P}$) and time-reversal ($\mathcal{T}$) symmetry can have strictly real energy spectrum ($\mathrm{Im}(E) = 0$), creating **illusion of absolute stability**.  
    The Mirror formed artificial $\mathcal{PT}$-symmetry in the Gray world: from outside, the Universe appeared in unshakable harmonious equilibrium. Yet beneath the surface hid an exponential parasitic sink:
